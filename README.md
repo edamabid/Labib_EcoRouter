@@ -1,4 +1,4 @@
-Lien de drive :https://drive.google.com/drive/folders/1ap3xPZZWL9PEyFQ-FgSwm-_CSsJIVVz2?hl=fr&fbclid=c
+
 
 # LABIB · MindShift 3.0
 
